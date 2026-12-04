@@ -1,0 +1,17 @@
+# Secrets & keys
+.env
+.env.*
+!.env.example
+
+# Runtime logs & reports
+logs/
+*.log
+overnight_summary.json
+monitor_status.json
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
